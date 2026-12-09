@@ -10,15 +10,17 @@ A simple, responsive personal website made with plain HTML, CSS, and JavaScript.
 
 ## Add a blog post
 
-1. Open `blog.html` in the repository on GitHub.
-2. Click the pencil icon (**Edit this file**).
-3. Find the last blog post. Copy its entire `<article class="post"> ... </article>` block.
-4. Paste the copy above the previous post, then change the date, title, and paragraph text.
-5. Keep each paragraph inside its own `<p> ... </p>` tags. Do not delete the surrounding page structure.
-6. Scroll down, enter a short commit message such as `Add new blog post`, and click **Commit changes** to save it to `main`.
-7. Wait a minute or two, then refresh the live site: https://jkovacsss.github.io/Personal-Website-GPT/
+Each post has two parts: a short listing on `blog.html` and a separate HTML page containing the full post.
 
-You can also add a post by editing `blog.html` on your computer and uploading/committing the changed file to the `main` branch.
+1. In the repository, click **Add file → Create new file**.
+2. Name the new file using a short title, ending in `.html` (for example, `my-new-post.html`).
+3. Copy the contents of `turkey-turkey.html` into the new file. This gives you the full page layout and navigation.
+4. Replace the page title, heading, date, and paragraphs with your new post. Keep the paragraph tags (`<p> ... </p>`) around each paragraph.
+5. Click **Commit changes** to save the new page to `main`.
+6. Open `blog.html`, click the pencil icon (**Edit this file**), and copy the existing post-listing block:
+   `<article class="post"> ... </article>`
+7. Paste the copied block above the existing listing. Change the date and title, and update both links so their `href` points to your new page (for example, `/Personal-Website-GPT/my-new-post.html`). The title and “Read more” links should point to the same page.
+8. Commit the changes to `main`. After GitHub Pages publishes, the blog page will show only the title/date and a link to read the full post.
 
 ## Add a book
 Open `books.html`, copy an existing book entry, and change its title and notes. Commit the changes to `main`.
